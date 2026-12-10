@@ -1,0 +1,577 @@
+[
+  {
+    "family": "LightGBM",
+    "representation": "raw_engineered",
+    "configuration": {
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 555,
+    "fit_seconds": 58.057133416004945,
+    "accuracy": 0.9894,
+    "macro_f1": 0.9713596327509127,
+    "per_class_recall": [
+      0.9948702005285248,
+      0.8862359550561798,
+      0.9848591549295774,
+      0.993858179787828
+    ],
+    "confusion_matrix": [
+      [
+        12800,
+        40,
+        22,
+        4
+      ],
+      [
+        77,
+        631,
+        4,
+        0
+      ],
+      [
+        37,
+        3,
+        2797,
+        3
+      ],
+      [
+        18,
+        1,
+        3,
+        3560
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "raw_engineered",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 283,
+    "fit_seconds": 52.748949499975424,
+    "accuracy": 0.98905,
+    "macro_f1": 0.9700636340952793,
+    "per_class_recall": [
+      0.9945593035908596,
+      0.8848314606741573,
+      0.9845070422535211,
+      0.9935790061418203
+    ],
+    "confusion_matrix": [
+      [
+        12796,
+        45,
+        19,
+        6
+      ],
+      [
+        78,
+        630,
+        4,
+        0
+      ],
+      [
+        38,
+        4,
+        2796,
+        2
+      ],
+      [
+        17,
+        1,
+        5,
+        3559
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "raw_engineered",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 50,
+      "feature_fraction": 1.0
+    },
+    "best_iteration": 268,
+    "fit_seconds": 54.85374987497926,
+    "accuracy": 0.98845,
+    "macro_f1": 0.9688299000891736,
+    "per_class_recall": [
+      0.9940929581843618,
+      0.8848314606741573,
+      0.9838028169014085,
+      0.992462311557789
+    ],
+    "confusion_matrix": [
+      [
+        12790,
+        50,
+        21,
+        5
+      ],
+      [
+        78,
+        630,
+        3,
+        1
+      ],
+      [
+        40,
+        4,
+        2794,
+        2
+      ],
+      [
+        20,
+        1,
+        6,
+        3555
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "raw",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 50,
+      "feature_fraction": 1.0
+    },
+    "best_iteration": 426,
+    "fit_seconds": 65.03963962499984,
+    "accuracy": 0.988,
+    "macro_f1": 0.9685362626096921,
+    "per_class_recall": [
+      0.9930825431369501,
+      0.8806179775280899,
+      0.9845070422535211,
+      0.993858179787828
+    ],
+    "confusion_matrix": [
+      [
+        12777,
+        48,
+        31,
+        10
+      ],
+      [
+        83,
+        627,
+        1,
+        1
+      ],
+      [
+        40,
+        2,
+        2796,
+        2
+      ],
+      [
+        16,
+        1,
+        5,
+        3560
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "raw",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 453,
+    "fit_seconds": 63.77473745797761,
+    "accuracy": 0.988,
+    "macro_f1": 0.968511786263896,
+    "per_class_recall": [
+      0.9929270946681176,
+      0.8778089887640449,
+      0.9852112676056338,
+      0.9944165270798436
+    ],
+    "confusion_matrix": [
+      [
+        12775,
+        45,
+        37,
+        9
+      ],
+      [
+        85,
+        625,
+        1,
+        1
+      ],
+      [
+        36,
+        2,
+        2798,
+        4
+      ],
+      [
+        14,
+        1,
+        5,
+        3562
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "raw",
+    "configuration": {
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 803,
+    "fit_seconds": 68.99264599999879,
+    "accuracy": 0.98785,
+    "macro_f1": 0.9678418987086785,
+    "per_class_recall": [
+      0.9926161977304524,
+      0.8792134831460674,
+      0.9845070422535211,
+      0.9949748743718593
+    ],
+    "confusion_matrix": [
+      [
+        12771,
+        51,
+        34,
+        10
+      ],
+      [
+        83,
+        626,
+        2,
+        1
+      ],
+      [
+        39,
+        2,
+        2796,
+        3
+      ],
+      [
+        14,
+        1,
+        3,
+        3564
+      ]
+    ]
+  },
+  {
+    "family": "Extra Trees",
+    "representation": "raw_engineered",
+    "configuration": {
+      "n_estimators": 500,
+      "max_features": 0.7
+    },
+    "fit_seconds": 314.1297969999723,
+    "accuracy": 0.9869,
+    "macro_f1": 0.9637745214020934,
+    "per_class_recall": [
+      0.9975128244986787,
+      0.8117977528089888,
+      0.9778169014084507,
+      0.990787269681742
+    ],
+    "confusion_matrix": [
+      [
+        12834,
+        14,
+        14,
+        4
+      ],
+      [
+        133,
+        578,
+        1,
+        0
+      ],
+      [
+        59,
+        2,
+        2777,
+        2
+      ],
+      [
+        27,
+        0,
+        6,
+        3549
+      ]
+    ]
+  },
+  {
+    "family": "Extra Trees",
+    "representation": "raw_engineered",
+    "configuration": {
+      "n_estimators": 500,
+      "max_features": "sqrt"
+    },
+    "fit_seconds": 20.869449459016323,
+    "accuracy": 0.9852,
+    "macro_f1": 0.9595866407480924,
+    "per_class_recall": [
+      0.9982123426084253,
+      0.7865168539325843,
+      0.972887323943662,
+      0.9877163595756561
+    ],
+    "confusion_matrix": [
+      [
+        12843,
+        12,
+        9,
+        2
+      ],
+      [
+        152,
+        560,
+        0,
+        0
+      ],
+      [
+        75,
+        0,
+        2763,
+        2
+      ],
+      [
+        40,
+        0,
+        4,
+        3538
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "engineered",
+    "configuration": {
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 780,
+    "fit_seconds": 43.37361079204129,
+    "accuracy": 0.98345,
+    "macro_f1": 0.9569037620308039,
+    "per_class_recall": [
+      0.9908285403388777,
+      0.8356741573033708,
+      0.9781690140845071,
+      0.9905080960357342
+    ],
+    "confusion_matrix": [
+      [
+        12748,
+        57,
+        43,
+        18
+      ],
+      [
+        109,
+        595,
+        5,
+        3
+      ],
+      [
+        53,
+        5,
+        2778,
+        4
+      ],
+      [
+        24,
+        1,
+        9,
+        3548
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "engineered",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 20,
+      "feature_fraction": 0.8
+    },
+    "best_iteration": 404,
+    "fit_seconds": 43.21598220797023,
+    "accuracy": 0.98305,
+    "macro_f1": 0.9564659544650566,
+    "per_class_recall": [
+      0.990906264573294,
+      0.8384831460674157,
+      0.9746478873239437,
+      0.9902289223897264
+    ],
+    "confusion_matrix": [
+      [
+        12749,
+        56,
+        41,
+        20
+      ],
+      [
+        107,
+        597,
+        6,
+        2
+      ],
+      [
+        62,
+        7,
+        2768,
+        3
+      ],
+      [
+        23,
+        2,
+        10,
+        3547
+      ]
+    ]
+  },
+  {
+    "family": "LightGBM",
+    "representation": "engineered",
+    "configuration": {
+      "num_leaves": 63,
+      "min_child_samples": 50,
+      "feature_fraction": 1.0
+    },
+    "best_iteration": 401,
+    "fit_seconds": 44.14066354202805,
+    "accuracy": 0.98305,
+    "macro_f1": 0.9560309770117992,
+    "per_class_recall": [
+      0.9912171615109591,
+      0.8356741573033708,
+      0.9746478873239437,
+      0.9896705750977107
+    ],
+    "confusion_matrix": [
+      [
+        12753,
+        55,
+        38,
+        20
+      ],
+      [
+        108,
+        595,
+        8,
+        1
+      ],
+      [
+        58,
+        9,
+        2768,
+        5
+      ],
+      [
+        26,
+        1,
+        10,
+        3545
+      ]
+    ]
+  },
+  {
+    "family": "HistGradientBoosting",
+    "representation": "engineered",
+    "configuration": {
+      "max_leaf_nodes": 63
+    },
+    "fit_seconds": 22.218933249998372,
+    "accuracy": 0.97665,
+    "macro_f1": 0.9448075589500224,
+    "per_class_recall": [
+      0.9811907352712576,
+      0.8609550561797753,
+      0.9721830985915493,
+      0.9868788386376326
+    ],
+    "confusion_matrix": [
+      [
+        12624,
+        120,
+        83,
+        39
+      ],
+      [
+        88,
+        613,
+        9,
+        2
+      ],
+      [
+        58,
+        9,
+        2761,
+        12
+      ],
+      [
+        27,
+        1,
+        19,
+        3535
+      ]
+    ]
+  },
+  {
+    "family": "HistGradientBoosting",
+    "representation": "engineered",
+    "configuration": {
+      "max_leaf_nodes": 31
+    },
+    "fit_seconds": 23.922070583037566,
+    "accuracy": 0.97665,
+    "macro_f1": 0.9417855782360712,
+    "per_class_recall": [
+      0.9807243898647598,
+      0.8525280898876404,
+      0.973943661971831,
+      0.9888330541596874
+    ],
+    "confusion_matrix": [
+      [
+        12618,
+        138,
+        77,
+        33
+      ],
+      [
+        94,
+        607,
+        9,
+        2
+      ],
+      [
+        58,
+        11,
+        2766,
+        5
+      ],
+      [
+        23,
+        3,
+        14,
+        3542
+      ]
+    ]
+  }
+]

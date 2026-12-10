@@ -1,0 +1,18 @@
+{
+  "rows": 20000,
+  "columns": 5,
+  "id_min": 100000,
+  "id_max": 119999,
+  "cnn_weight": 0.7,
+  "lightgbm_weight": 0.30000000000000004,
+  "probability_sum_min": 0.9999999999999997,
+  "probability_sum_max": 1.0000000000000002,
+  "probability_min": 4.0501850595962627e-07,
+  "probability_max": 0.9999749793521242,
+  "predicted_class_counts": [
+    12905,
+    707,
+    2867,
+    3521
+  ]
+}

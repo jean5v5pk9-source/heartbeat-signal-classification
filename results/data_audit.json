@@ -1,0 +1,42 @@
+{
+  "train_shape": [
+    100000,
+    205
+  ],
+  "test_shape": [
+    20000,
+    205
+  ],
+  "train_id_range": [
+    0,
+    99999
+  ],
+  "test_id_range": [
+    100000,
+    119999
+  ],
+  "class_counts": {
+    "0": 64327,
+    "1": 3562,
+    "2": 14199,
+    "3": 17912
+  },
+  "class_fractions": {
+    "0": 0.64327,
+    "1": 0.03562,
+    "2": 0.14199,
+    "3": 0.17912
+  },
+  "value_range": [
+    0.0,
+    1.0
+  ],
+  "effective_length": {
+    "min": 10,
+    "median": 125.0,
+    "max": 205,
+    "fully_padded_count": 0
+  },
+  "exact_duplicate_train_rows_beyond_first": 0,
+  "exact_train_test_overlap_hashes": 0
+}

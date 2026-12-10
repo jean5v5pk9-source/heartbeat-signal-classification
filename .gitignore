@@ -1,0 +1,17 @@
+# macOS and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large source datasets and reproducible caches
+data/train.csv
+data/testA.csv
+data/cache/
+
+# Temporary archives
+*.zip
+
+# Local logs
+*.log
